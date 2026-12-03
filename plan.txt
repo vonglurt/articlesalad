@@ -1,0 +1,18 @@
+# The calendar. One entry per line:   when | slot | what
+#
+#   when  YYYY-MM-DD, or "every mon" ... "every sun" for weekly items
+#   slot  breakfast, lunch, dinner, prep, shop, or any one word.
+#         "prep" and "shop" items on Sat/Sun show up under Weekend Prep.
+#   what  free text, or @recipe-slug to link a recipe (a note may follow)
+#
+# Lines starting with # are comments.
+
+2026-12-03 | dinner | @dutch-oven-turkey
+2026-12-04 | lunch  | Turkey sandwiches on rye, cranberry mayo
+2026-12-05 | prep   | Turkey stock from the carcass, 3–4 h simmer
+2026-12-06 | dinner | Turkey and wild rice soup from the stock
+
+every sat  | shop   | Farmers market: see In Season
+every sun  | prep   | Wash and spin greens for the week
+every sun  | prep   | Cook a pot of grains for weeknight bowls
+every sun  | prep   | Portion stock into 1-qt containers, label and freeze

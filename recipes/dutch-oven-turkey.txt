@@ -1,0 +1,123 @@
+title: Dutch Oven Braise-Roasted Turkey
+subtitle: 7 lb whole turkey · covered braise-roast, then uncovered high-heat finish · smoky herb butter · pan gravy
+card: Covered 325 °F braise in enameled cast iron, then a 425 °F finish. Smoky herb butter, pan gravy.
+serves: 6–8
+time: about 3 h
+season: fall, winter
+tags: poultry, holiday, weekend, dutch oven
+facts: 325 °F = Covered phase | 425 °F = Uncovered finish | ≈ 2¼–2¾ h = Total oven time | 165 °F = Breast, after rest
+
+# Target Temperatures
+| Where | Pull from heat | Final after rest | Notes |
+| Breast, thickest part (not touching bone) | 158–160 °F | 163–165 °F | Carryover adds about 5 °F during a 20–30 min tented rest. USDA single-point safe temp is 165 °F. |
+| Thigh, innermost, near the joint | 175 °F or more | 175–180 °F | Safe at 165 °F, but tender at 175 °F or above because the collagen has broken down. |
+| Juices and joint | clear juices | leg wiggles freely | Secondary checks only. **The thermometer decides.** |
+
+# Ingredients
+::cols
+## Bird
+- 1 turkey, about 7 lb, **fully thawed** (cavity has no ice), giblets removed
+- Kosher salt: 2 tsp Diamond Crystal *or* 1¼ tsp Morton
+- 1 tsp black pepper, freshly ground
+
+## Smoky herb butter
+- 6 Tbsp unsalted butter, softened
+- 3 garlic cloves, grated
+- 1 Tbsp fresh thyme leaves (or 1 tsp dried)
+- 2 tsp fresh sage, minced (or ½ tsp rubbed)
+- 1 tsp fresh rosemary, minced (or ½ tsp dried, crumbled)
+- Zest of 1 lemon
+- 1½ tsp **smoked paprika** (pimentón)
+- ¼ tsp chipotle powder or cayenne (optional, adds depth more than heat)
+- ½ tsp onion powder
+::col
+## Cavity aromatics
+- 1 bay leaf and a little thyme
+- ½ onion, in wedges
+- ½ lemon (the zested one), halved
+- ½ head garlic, halved crosswise
+- A few sprigs thyme, rosemary or sage
+
+## Braising liquid and vegetable rack
+- 2 cups water
+- 1 onion, 2 carrots, 2 celery ribs, in thick chunks *(they act as a rack)*
+- ½ cup dry white wine or hard cider, or 1 Tbsp cider vinegar
+- 1 tsp black peppercorns, 1 more bay leaf
+- **Smoke option:** 1 bag **Lapsang Souchong** tea *or* ¼ tsp liquid smoke (no more)
+
+## Gravy
+- 3 Tbsp butter + 3 Tbsp flour
+- 2–2½ cups strained pot liquid (top up with stock if needed)
+- Salt, pepper, splash of soy sauce or Worcestershire
+::end
+
+> **Food safety:** USDA advises against rinsing raw poultry because it splashes bacteria. If you did rinse it, **sanitize the sink, faucet and counters within about 3 ft**. Keep the oven at **325 °F or higher**: the bird has to pass 40→140 °F well within 4 h, so "slow" here means a low oven temperature and a lid, not a 225 °F oven.
+
+# Method
+1. **Oven.** Rack in the lower third. Preheat to **325 °F**. With convection on, 325 °F convection is fine for the covered phase; the lid makes the fan nearly irrelevant.
+2. **Dry the bird.** Pat it *thoroughly* dry inside and out. Wet skin cannot brown or hold butter.
+3. **Make the butter.** Mash all the herb-butter ingredients together with half the salt and pepper.
+4. **Butter under the skin.** Loosen the breast and thigh skin with your fingers. Push about ⅔ of the butter *under* the skin and massage it flat. Rub the remaining ⅓ over the outside. Season the outside with the rest of the salt and pepper.
+5. **Aromatics.** Pack the cavity loosely with the onion, lemon, garlic, herbs and bay. Tie the legs and tuck the wing tips.
+6. **Build the pot.** Lay the vegetable chunks in the water as a rack. Add the wine, peppercorns, bay and tea bag (or liquid smoke). Set the turkey **breast-up** on the vegetables. The liquid should come up only ½–1 in on the bird.
+7. **Probe.** Put a leave-in probe in the thickest part of the breast, angled toward the center and not touching bone. Route the cable under the lid.
+8. **Covered braise-roast, 325 °F.** Lid on. Cook until the **breast reads 145–150 °F**, usually 1¾–2¼ h from fridge-cold. First check at [[1h30m]]. Baste once at the halfway point if you like.
+9. **Uncover and finish, 425 °F** (400 °F convection). Remove the lid and baste the skin with pot juices and a little melted butter. Roast uncovered [[20m]] to 35 min, until the skin is mahogany, the **breast reads 158–160 °F** and the **thigh reads 175 °F or more**. Tent with foil if the skin browns first.
+10. **Rest.** Move the bird to a board, tent loosely with foil, and rest [[25m]]. Confirm the breast reaches 163–165 °F.
+11. **Gravy, during the rest.** Strain the pot liquid, pressing on the vegetables. Remove the tea bag and skim the fat. Cook the butter and flour 2–3 min until blond, whisk in the liquid gradually, and simmer [[6m]] until it coats a spoon. Season, and add a dash of soy for depth.
+12. **Carve.** Take off the legs, then the breast lobes whole. Slice the breast across the grain.
+
+# Timing
+| Clock | Action |
+| 0:00 | Pot in, covered, 325 °F |
+| 1:00 | Optional baste; top up ½ cup hot water if the liquid is under ½ in |
+| 1:30 | First temp check. Expect the breast around 120–135 °F |
+| ≈1:45–2:15 | Breast 145–150 °F: lid off, oven 425 °F, baste |
+| ≈2:10–2:45 | Breast 158–160 °F, thigh 175 °F or more: pull |
+| +20–30 min | Rest, make gravy, confirm 165 °F |
+
+Go by temperature, not the clock. Bird shape, starting temperature and how tight the lid fits can each move the times ±20 min.
+
+::page
+# The Physics: What Controls Cook Time
+## 1. The lid limits the pot to about 212 °F
+With 2 cups of water under a lid, the air inside the pot is saturated steam, which cannot get much hotter than water's boiling point (about 205–212 °F) while liquid remains. Raising the oven from 325 °F to 350 °F mainly brings the pot to a simmer sooner; it does *not* make the bird's surroundings hotter. That is the slow cook: a gentle, wet environment of about 210 °F. Condensing steam also releases latent heat onto the cold bird, so it transfers heat better than dry air at the same temperature.
+
+## 2. Convection fan
+The fan speeds heating of the pot's *outside* and does little inside a lidded pot. For the uncovered finish, set 25 °F lower on convection or expect browning about 15–20% faster.
+
+## 3. Energy estimate
+| Mass | Specific heat | Temperature rise | Energy |
+| Turkey 3.22 kg (7.09 lb) | ≈ 3.5 kJ/kg·K | 4 → ≈ 70 °C average (Δ 66 K) | ≈ 745 kJ |
+| Water 0.47 kg (2 cups) | 4.18 kJ/kg·K | 20 → 98 °C (Δ 78 K) | ≈ 155 kJ |
+| Enameled cast-iron pot ≈ 6 kg | ≈ 0.46 kJ/kg·K | 20 → ≈ 150 °C (Δ 130 K) | ≈ 360 kJ |
+| **Total**, plus some evaporation | | | **≈ 1.3 MJ** |
+
+A household oven element delivers about 2.5–3.5 kW, so 1.3 MJ is roughly **8–10 minutes** of full power. **Energy supply is not the bottleneck; conduction into the meat is.**
+
+## 4. Conduction sets the time
+Heat moves into meat by conduction, with thermal diffusivity α ≈ 1.3×10⁻⁷ m²/s. The time to heat the center grows with the **square of thickness**, not with weight. For a breast about 5 cm (2 in) from surface to center: t ≈ Fo · L² / α ≈ 0.22 × (0.05 m)² / 1.3×10⁻⁷ m²/s ≈ **4,200 s ≈ 70 min**, with the surface held at about 210 °F from minute zero. Add 20–30 min for the pot to come up to a simmer: **≈ 1¾–2 h to a 145–150 °F breast**. This is also why minutes-per-pound rules fail for odd shapes.
+
+## 5. Covered braise vs. low-and-slow smoking
+| | Smoker (225–275 °F, dry) | This method (covered, then open) |
+| Environment | Dry air; skin dehydrates and takes smoke | Steam at about 210 °F, then dry 425 °F |
+| Time, 7 lb bird | ≈ 3½–4½ h | ≈ 2¼–2¾ h |
+| Smoke flavor | Wood combustion: phenols, guaiacol, syringol | Smoked paprika, Lapsang tea, or a trace of liquid smoke |
+| Texture | Firm bark; rubbery skin unless finished hot | Very moist meat; crisp skin from the open finish |
+
+## 6. A smoky effect in the oven
+- **Lapsang Souchong tea** (pine-smoked black tea): 1 bag in the braising liquid. Its steam carries real smoke phenols, so this is the most convincing option.
+- **Smoked paprika and chipotle** in the butter: smoky aroma that blooms in the fat.
+- **Smoked salt** for part of the finishing salt.
+- **Liquid smoke:** ¼ tsp at most. More tastes acrid.
+- **Smoke-tray trick:** for the 425 °F phase only, a foil packet of soaked wood chips with holes poked in it on a sheet pan on the lowest rack. Run the hood fan and expect the smoke alarm. Skip it if your oven floor hides an element.
+
+# Troubleshooting
+- **Extra vegetables in the pot** (for example 1 lb baby carrots + 3 onions, about 0.9 kg): roughly 300 kJ more to heat, about 25% more total. The pot takes 10–15 min longer to reach a simmer, but the steam ceiling is unchanged, so add about **15 min** to the covered phase. They also release about ½ cup of liquid: **ladle the liquid down to ½ in before uncovering** so the skin browns, and reduce the extra on the stovetop for gravy. Lift the vegetables out with a slotted spoon and serve them as a side.
+- **Basting:** each lid-off costs steam and a few minutes. Baste at most once while covered; do the real basting every 10 min in the uncovered 425 °F phase.
+- **Breast done, thigh not:** cut the legs off and return them to the pot at 425 °F for 10–15 min while the breast rests.
+- **Skin pale and soft:** leave it uncovered longer, or broil 2–4 min while watching closely.
+- **Liquid boiling dry:** add ½ cup *hot* water. Cold liquid on hot enameled cast iron can crack the enamel.
+- **Enameled pot lid knob:** some black phenolic knobs are rated only to about 375–400 °F. Fine at 325 °F, and the lid is off for the 425 °F finish.
+- **Readings vary a lot:** you are touching bone or a cavity air pocket. Re-probe in the thickest part.
+- **Gravy too salty:** loosen with unsalted stock or water and a squeeze of lemon.

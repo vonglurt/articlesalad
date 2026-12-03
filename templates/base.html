@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<link rel="stylesheet" href="{{root}}static/diner.css">
+<script defer src="{{root}}static/app.js"></script>
+</head>
+<body class="{{page}}">
+<header class="diner">
+  <div class="vinyl">
+    <a class="sign" href="{{root}}index.html">Article<span>Salad</span></a>
+    <span class="tagline">Diner Kitchen · recipes · weekly plan · weekend prep</span>
+    <div class="decor" aria-hidden="false">
+      <span class="dancer" data-dancer aria-hidden="true"></span>
+      <span class="dancer" data-dancer aria-hidden="true"></span>
+      <button type="button" class="catclock" data-catclock="normal" title="Cat clock: click to set alarms" aria-label="Cat clock. Open alarms"></button>
+      <button type="button" class="catclock" data-catclock="backwards" title="The strange cat: runs backwards. Click to set alarms" aria-label="Backwards cat clock. Open alarms"></button>
+    </div>
+  </div>
+  <div class="counter-edge"></div>
+</header>
+
+<main>
+{{body}}
+</main>
+
+<footer class="footer no-print">Built from plain text files · <code>make</code> to rebuild</footer>
+
+<div id="alarm-ring" role="alert" hidden>
+  <span class="ring-cat">🐈</span>
+  <b class="ring-label"></b>
+  <button type="button" data-ring="snooze">Snooze 5 min</button>
+  <button type="button" data-ring="dismiss">Dismiss</button>
+</div>
+
+<div id="alarm-panel" class="panel" role="dialog" aria-label="Cat clock alarms" hidden>
+  <div class="panel-head"><h2>Cat Clock Alarms</h2><button type="button" data-close aria-label="Close">✕</button></div>
+  <form id="alarm-form">
+    <label>What <input name="label" placeholder="Baste the turkey" maxlength="80"></label>
+    <div class="row">
+      <label>In <input name="mins" type="number" min="1" max="1440" step="1" placeholder="min"></label>
+      <span>or at</span>
+      <label><input name="at" type="time"></label>
+      <button type="submit">Set</button>
+    </div>
+  </form>
+  <ul class="alarm-list"></ul>
+  <p class="hint">Keep this tab open. Browsers may delay timers in background tabs by up to a minute, so the cats also send a notification if you allow it.</p>
+</div>
+</body>
+</html>

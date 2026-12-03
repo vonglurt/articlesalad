@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArticleSalad · Diner Kitchen</title>
+<link rel="stylesheet" href="static/diner.css">
+<script defer src="static/app.js"></script>
+</head>
+<body class="page-index">
+<header class="diner">
+  <div class="vinyl">
+    <a class="sign" href="index.html">Article<span>Salad</span></a>
+    <span class="tagline">Diner Kitchen · recipes · weekly plan · weekend prep</span>
+    <div class="decor" aria-hidden="false">
+      <span class="dancer" data-dancer aria-hidden="true"></span>
+      <span class="dancer" data-dancer aria-hidden="true"></span>
+      <button type="button" class="catclock" data-catclock="normal" title="Cat clock: click to set alarms" aria-label="Cat clock. Open alarms"></button>
+      <button type="button" class="catclock" data-catclock="backwards" title="The strange cat: runs backwards. Click to set alarms" aria-label="Backwards cat clock. Open alarms"></button>
+    </div>
+  </div>
+  <div class="counter-edge"></div>
+</header>
+
+<main>
+<section class="dash">
+  <div class="panel week">
+    <div class="panel-head">
+      <h2>This Week</h2><span class="week-label"></span>
+      <span class="spacer"></span>
+      <span class="no-print">
+        <button type="button" class="wk-prev" aria-label="Previous week">◀</button>
+        <button type="button" class="wk-today">Today</button>
+        <button type="button" class="wk-next" aria-label="Next week">▶</button>
+      </span>
+    </div>
+    <div class="week-grid" id="week"><ul><li>2026-12-03 · dinner · Dutch Oven Braise-Roasted Turkey</li><li>2026-12-04 · lunch · Turkey sandwiches on rye, cranberry mayo</li><li>2026-12-05 · prep · Turkey stock from the carcass, 3–4 h simmer</li><li>2026-12-06 · dinner · Turkey and wild rice soup from the stock</li><li>every sat · shop · Farmers market: see In Season</li><li>every sun · prep · Wash and spin greens for the week</li><li>every sun · prep · Cook a pot of grains for weeknight bowls</li><li>every sun · prep · Portion stock into 1-qt containers, label and freeze</li></ul></div>
+  </div>
+
+  <div class="panel weekend">
+    <div class="panel-head"><h2>Weekend Prep</h2><span class="weekend-label"></span></div>
+    <ul id="weekend" class="tri-list"></ul>
+    <h3>Make-ahead recipes</h3>
+    <ul id="prep-ideas" class="link-list"></ul>
+  </div>
+
+  <div class="panel season">
+    <div class="panel-head"><h2>In Season</h2><span class="season-label"></span></div>
+    <ul id="produce" class="chips"></ul>
+    <h3>Seasonal recipes</h3>
+    <ul id="season-recipes" class="link-list"></ul>
+  </div>
+
+  <div class="panel alarms no-print">
+    <div class="panel-head"><h2>Cat Clock Alarms</h2></div>
+    <ul class="alarm-list"></ul>
+    <button type="button" class="open-alarms">Set an alarm</button>
+  </div>
+</section>
+
+<section class="panel rolodex-wrap">
+  <div class="panel-head"><h2>Recipe Rolodex</h2></div>
+  <div class="rolodex" tabindex="0" aria-label="Recipe cards. Use the arrow keys to flip">
+    <div class="rtabs"><button type="button" data-letter="A" disabled>A</button><button type="button" data-letter="B" disabled>B</button><button type="button" data-letter="C" disabled>C</button><button type="button" data-letter="D">D</button><button type="button" data-letter="E" disabled>E</button><button type="button" data-letter="F" disabled>F</button><button type="button" data-letter="G" disabled>G</button><button type="button" data-letter="H" disabled>H</button><button type="button" data-letter="I" disabled>I</button><button type="button" data-letter="J" disabled>J</button><button type="button" data-letter="K" disabled>K</button><button type="button" data-letter="L" disabled>L</button><button type="button" data-letter="M" disabled>M</button><button type="button" data-letter="N" disabled>N</button><button type="button" data-letter="O" disabled>O</button><button type="button" data-letter="P" disabled>P</button><button type="button" data-letter="Q" disabled>Q</button><button type="button" data-letter="R" disabled>R</button><button type="button" data-letter="S" disabled>S</button><button type="button" data-letter="T" disabled>T</button><button type="button" data-letter="U" disabled>U</button><button type="button" data-letter="V" disabled>V</button><button type="button" data-letter="W" disabled>W</button><button type="button" data-letter="X" disabled>X</button><button type="button" data-letter="Y" disabled>Y</button><button type="button" data-letter="Z" disabled>Z</button><button type="button" data-letter="+" title="How to add a card">+</button></div>
+    <div class="rstage"><a class="rcard" data-letter="D" href="recipes/dutch-oven-turkey.html"><span class="rletter">D</span><h3>Dutch Oven Braise-Roasted Turkey</h3><p>Covered 325 °F braise in enameled cast iron, then a 425 °F finish. Smoky herb butter, pan gravy.</p><p class="rmeta">serves 6–8 · about 3 h · fall, winter</p><p class="rtags">#poultry #holiday #weekend #dutch oven</p></a><div class="rcard help" data-letter="+">
+<span class="rletter">+</span><h3>Add a card</h3>
+<p>make new slug=apple-crisp title="Apple Crisp"</p>
+<p>Edit recipes/apple-crisp.txt, then: make</p>
+<p class="rmeta">Calendar: plan.txt · Produce: seasonal.txt</p></div></div>
+    <button type="button" class="rprev knob" aria-label="Previous card">◀</button>
+    <button type="button" class="rnext knob" aria-label="Next card">▶</button>
+    <p class="rcount"></p>
+  </div>
+</section>
+
+<script id="data" type="application/json">{"recipes": [{"slug": "dutch-oven-turkey", "title": "Dutch Oven Braise-Roasted Turkey", "card": "Covered 325 °F braise in enameled cast iron, then a 425 °F finish. Smoky herb butter, pan gravy.", "time": "about 3 h", "serves": "6–8", "season": ["fall", "winter"], "tags": ["poultry", "holiday", "weekend", "dutch oven"]}], "plan": [{"slot": "dinner", "date": "2026-12-03", "recipe": "dutch-oven-turkey", "text": "Dutch Oven Braise-Roasted Turkey"}, {"slot": "lunch", "date": "2026-12-04", "text": "Turkey sandwiches on rye, cranberry mayo"}, {"slot": "prep", "date": "2026-12-05", "text": "Turkey stock from the carcass, 3–4 h simmer"}, {"slot": "dinner", "date": "2026-12-06", "text": "Turkey and wild rice soup from the stock"}, {"slot": "shop", "dow": 5, "text": "Farmers market: see In Season"}, {"slot": "prep", "dow": 6, "text": "Wash and spin greens for the week"}, {"slot": "prep", "dow": 6, "text": "Cook a pot of grains for weeknight bowls"}, {"slot": "prep", "dow": 6, "text": "Portion stock into 1-qt containers, label and freeze"}], "seasonal": {"winter": ["citrus", "kale", "collards", "Brussels sprouts", "cabbage", "leeks", "parsnips", "turnips", "sweet potatoes", "winter squash", "pomegranates", "pears"], "spring": ["asparagus", "peas", "ramps", "radishes", "spring onions", "artichokes", "strawberries", "rhubarb", "fava beans", "new potatoes"], "summer": ["tomatoes", "sweet corn", "zucchini", "eggplant", "peppers", "green beans", "cucumbers", "peaches", "berries", "melons", "basil"], "fall": ["apples", "pears", "winter squash", "pumpkin", "sweet potatoes", "Brussels sprouts", "cauliflower", "broccoli", "cranberries", "grapes", "mushrooms"]}}</script>
+
+</main>
+
+<footer class="footer no-print">Built from plain text files · <code>make</code> to rebuild</footer>
+
+<div id="alarm-ring" role="alert" hidden>
+  <span class="ring-cat">🐈</span>
+  <b class="ring-label"></b>
+  <button type="button" data-ring="snooze">Snooze 5 min</button>
+  <button type="button" data-ring="dismiss">Dismiss</button>
+</div>
+
+<div id="alarm-panel" class="panel" role="dialog" aria-label="Cat clock alarms" hidden>
+  <div class="panel-head"><h2>Cat Clock Alarms</h2><button type="button" data-close aria-label="Close">✕</button></div>
+  <form id="alarm-form">
+    <label>What <input name="label" placeholder="Baste the turkey" maxlength="80"></label>
+    <div class="row">
+      <label>In <input name="mins" type="number" min="1" max="1440" step="1" placeholder="min"></label>
+      <span>or at</span>
+      <label><input name="at" type="time"></label>
+      <button type="submit">Set</button>
+    </div>
+  </form>
+  <ul class="alarm-list"></ul>
+  <p class="hint">Keep this tab open. Browsers may delay timers in background tabs by up to a minute, so the cats also send a notification if you allow it.</p>
+</div>
+</body>
+</html>

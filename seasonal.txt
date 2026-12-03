@@ -1,0 +1,7 @@
+# Produce in season, roughly, for the northern US.   season | item, item, ...
+# Seasons: winter = Dec–Feb, spring = Mar–May, summer = Jun–Aug, fall = Sep–Nov.
+
+winter | citrus, kale, collards, Brussels sprouts, cabbage, leeks, parsnips, turnips, sweet potatoes, winter squash, pomegranates, pears
+spring | asparagus, peas, ramps, radishes, spring onions, artichokes, strawberries, rhubarb, fava beans, new potatoes
+summer | tomatoes, sweet corn, zucchini, eggplant, peppers, green beans, cucumbers, peaches, berries, melons, basil
+fall   | apples, pears, winter squash, pumpkin, sweet potatoes, Brussels sprouts, cauliflower, broccoli, cranberries, grapes, mushrooms

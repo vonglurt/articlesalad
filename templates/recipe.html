@@ -1,0 +1,21 @@
+<p class="crumbs no-print"><a href="../index.html">◀ Dashboard &amp; Rolodex</a></p>
+<article class="recipe-card" data-slug="{{slug}}" data-title="{{title}}">
+  <span class="card-tab">{{letter}}</span>
+  <header class="card-head">
+    <h1>{{title}}</h1>
+    <p class="sub">{{subtitle}}</p>
+    <p class="meta">{{meta}}</p>
+  </header>
+  {{facts}}
+  <div class="card-body">
+{{content}}
+  </div>
+  <div class="stepbar no-print" hidden>
+    <span class="progress-text"></span>
+    <div class="progress"><div class="progress-fill"></div></div>
+    <button type="button" data-act="half">½ Half</button>
+    <button type="button" data-act="next">✓ Done, next</button>
+    <button type="button" data-act="focus" aria-pressed="false">One at a time</button>
+    <button type="button" data-act="reset">Reset</button>
+  </div>
+</article>

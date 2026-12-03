@@ -1,0 +1,18 @@
+title: TITLE
+subtitle: One line under the title
+card: One or two lines for the rolodex card.
+serves: 4
+time: 45 min
+season: all
+tags: weeknight
+
+# Ingredients
+- First ingredient
+- Second ingredient
+
+# Method
+1. First step. A timer button looks like this: [[10m]]
+2. **Bold lead-in.** Second step.
+
+# Notes
+Anything else.

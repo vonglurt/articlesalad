@@ -1,0 +1,47 @@
+<section class="dash">
+  <div class="panel week">
+    <div class="panel-head">
+      <h2>This Week</h2><span class="week-label"></span>
+      <span class="spacer"></span>
+      <span class="no-print">
+        <button type="button" class="wk-prev" aria-label="Previous week">◀</button>
+        <button type="button" class="wk-today">Today</button>
+        <button type="button" class="wk-next" aria-label="Next week">▶</button>
+      </span>
+    </div>
+    <div class="week-grid" id="week">{{week_fallback}}</div>
+  </div>
+
+  <div class="panel weekend">
+    <div class="panel-head"><h2>Weekend Prep</h2><span class="weekend-label"></span></div>
+    <ul id="weekend" class="tri-list"></ul>
+    <h3>Make-ahead recipes</h3>
+    <ul id="prep-ideas" class="link-list"></ul>
+  </div>
+
+  <div class="panel season">
+    <div class="panel-head"><h2>In Season</h2><span class="season-label"></span></div>
+    <ul id="produce" class="chips"></ul>
+    <h3>Seasonal recipes</h3>
+    <ul id="season-recipes" class="link-list"></ul>
+  </div>
+
+  <div class="panel alarms no-print">
+    <div class="panel-head"><h2>Cat Clock Alarms</h2></div>
+    <ul class="alarm-list"></ul>
+    <button type="button" class="open-alarms">Set an alarm</button>
+  </div>
+</section>
+
+<section class="panel rolodex-wrap">
+  <div class="panel-head"><h2>Recipe Rolodex</h2></div>
+  <div class="rolodex" tabindex="0" aria-label="Recipe cards. Use the arrow keys to flip">
+    <div class="rtabs">{{tabs}}</div>
+    <div class="rstage">{{cards}}</div>
+    <button type="button" class="rprev knob" aria-label="Previous card">◀</button>
+    <button type="button" class="rnext knob" aria-label="Next card">▶</button>
+    <p class="rcount"></p>
+  </div>
+</section>
+
+<script id="data" type="application/json">{{data}}</script>
