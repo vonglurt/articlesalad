@@ -241,6 +241,7 @@ li.step.current { background: #fff2c2; box-shadow: inset 4px 0 0 var(--mustard);
 .alarm-list { list-style: none; margin: .7rem 0; padding: 0; }
 .alarm-list li { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .25rem 0; border-bottom: 1px dashed #bbb; }
 .alarm-list li button { padding: .15rem .45rem; }
+.test-meow { margin: 0 0 .6rem; }
 .hint { margin: 0; font-size: .78rem; color: #666; }
 #alarm-ring {
   position: fixed; top: 1rem; left: 50%; z-index: 60; transform: translateX(-50%);

@@ -128,6 +128,7 @@
   $('[data-close]', panel).addEventListener('click', () => { panel.hidden = true; });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') panel.hidden = true; });
   $$('.open-alarms').forEach(b => b.addEventListener('click', openPanel));
+  $$('.test-meow').forEach(b => b.addEventListener('click', () => { wakeAudio(); meow(0); meow(0.9); }));
   $('#alarm-form').addEventListener('submit', e => {
     e.preventDefault();
     const f = e.target.elements;
